@@ -59,6 +59,7 @@ function App() {
 
   return (
     <>
+      <h2>Calculator :)</h2>
       <Display
         previous={
           previousValue && operator ? `${previousValue} ${operator}` : ""
